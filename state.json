@@ -1,5 +1,21 @@
 {
   "items": {
+    "tr15459746447574": {
+      "uid": "tr15459746447574",
+      "title": "Crash Diver（クラッシュダイバー）",
+      "price": "1 350 ¥",
+      "link": "https://t-route.net/products/crash-diver-クラッシュダイバー",
+      "shop": "t-Route",
+      "extra": ""
+    },
+    "tr15552969474262": {
+      "uid": "tr15552969474262",
+      "title": "BeRBie girl F 1091 Color 2026(バービーガールF1091カラー2026)",
+      "price": "1 541 ¥",
+      "link": "https://t-route.net/products/berbie-girl-f-1091-color-2026バービーガールf1091カラー2026",
+      "shop": "t-Route",
+      "extra": "нет в наличии"
+    },
     "tr15553101070550": {
       "uid": "tr15553101070550",
       "title": "CARDIFF DIVERISE 45F/55F 1091 Color（カーディフダイバライズ45F/55F 1091カラー）",
@@ -9355,10 +9371,10 @@
     "tr8786312757462": {
       "uid": "tr8786312757462",
       "title": "Punch 1091 color（パンチ爆釣チューン 1091カラー）",
-      "price": "1 070 ¥",
+      "price": "1 100 ¥",
       "link": "https://t-route.net/products/punch-1091-color-パンチ爆釣チューン-1091カラー",
       "shop": "t-Route",
-      "extra": ""
+      "extra": "нет в наличии"
     },
     "tr8786237980886": {
       "uid": "tr8786237980886",
@@ -18673,5 +18689,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-11T13:34:10.324569+03:00"
+  "last_check": "2026-12-11T14:27:07.549639+03:00"
 }
