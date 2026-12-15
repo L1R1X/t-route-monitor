@@ -1128,14 +1128,6 @@
       "shop": "t-Route",
       "extra": ""
     },
-    "tr8138556506326": {
-      "uid": "tr8138556506326",
-      "title": "999.9 meister Gray wolf（フォーナインマイスターグレイウルフ）",
-      "price": "65 500 ¥",
-      "link": "https://t-route.net/products/999-9-meister-blue-wolf-613ul-trz-フォーナインマイスターブルーウルフ-のコピー",
-      "shop": "t-Route",
-      "extra": ""
-    },
     "tr9521279402198": {
       "uid": "tr9521279402198",
       "title": "GOD HANDS Spoon Morning Haze series（ゴッドハンズスプーンモーニングヘイズシリーズ）",
@@ -2477,14 +2469,6 @@
       "title": "Naburaya Spoon SAINOKUNI Color（なぶらやスプーン彩の国カラー）",
       "price": "480 ¥",
       "link": "https://t-route.net/products/naburaya-spoon-sainokuni-color-なぶらやスプーン彩の国カラー",
-      "shop": "t-Route",
-      "extra": ""
-    },
-    "tr7987595149526": {
-      "uid": "tr7987595149526",
-      "title": "999.9 meister White Wolf（フォーナインマイスターホワイトウルフ）",
-      "price": "61 270 ¥",
-      "link": "https://t-route.net/products/999-9-white-wolf-58ul-フォーナインマイスターホワイトウルフ",
       "shop": "t-Route",
       "extra": ""
     },
@@ -18705,5 +18689,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-15T13:10:57.227781+03:00"
+  "last_check": "2026-12-15T13:15:54.028049+03:00"
 }
