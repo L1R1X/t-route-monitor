@@ -1,5 +1,13 @@
 {
   "items": {
+    "tr15571445842134": {
+      "uid": "tr15571445842134",
+      "title": "Little Diner Galette（リトルダイナーガレット）",
+      "price": "0 ¥",
+      "link": "https://t-route.net/products/little-diner-galette-リトルダイナーガレット",
+      "shop": "t-Route",
+      "extra": "нет в наличии"
+    },
     "tr15571377225942": {
       "uid": "tr15571377225942",
       "title": "Little Diner Grande GANOFF（リトルダイナーグランデガノフ）",
@@ -18737,5 +18745,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-16T11:05:41.080471+03:00"
+  "last_check": "2026-12-16T11:10:50.172299+03:00"
 }
