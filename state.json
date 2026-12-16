@@ -1,5 +1,13 @@
 {
   "items": {
+    "tr15571377225942": {
+      "uid": "tr15571377225942",
+      "title": "Little Diner Grande GANOFF（リトルダイナーグランデガノフ）",
+      "price": "0 ¥",
+      "link": "https://t-route.net/products/little-diner-grande-ganoff-リトルダイナーグランデガノフ",
+      "shop": "t-Route",
+      "extra": "нет в наличии"
+    },
     "tr15566581006550": {
       "uid": "tr15566581006550",
       "title": "B-SPA Tik 2026 Uchoten color（ビースパティック2026有頂天カラー）",
@@ -18729,5 +18737,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-16T10:35:44.060121+03:00"
+  "last_check": "2026-12-16T10:40:49.000561+03:00"
 }
