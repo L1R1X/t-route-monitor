@@ -1246,7 +1246,7 @@
       "price": "1 800 ¥",
       "link": "https://t-route.net/products/kushi-dango-splasher-串団子スプラッシャー",
       "shop": "t-Route",
-      "extra": "нет в наличии"
+      "extra": ""
     },
     "tr9517366837462": {
       "uid": "tr9517366837462",
@@ -2822,7 +2822,7 @@
       "price": "570 ¥",
       "link": "https://t-route.net/products/vanfook-experthook-heavy-ヴァンフック-エキスパートフックヘビー",
       "shop": "t-Route",
-      "extra": "нет в наличии"
+      "extra": ""
     },
     "tr9328646291670": {
       "uid": "tr9328646291670",
@@ -18737,5 +18737,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-17T07:45:48.255113+03:00"
+  "last_check": "2026-12-17T07:50:50.760966+03:00"
 }
