@@ -1,5 +1,13 @@
 {
   "items": {
+    "tr15583048630486": {
+      "uid": "tr15583048630486",
+      "title": "CRANK 33 TR Light（クランク33TRライト）",
+      "price": "0 ¥",
+      "link": "https://t-route.net/products/crank-33-tr-light-クランク33trライト",
+      "shop": "t-Route",
+      "extra": "нет в наличии"
+    },
     "tr15582974312662": {
       "uid": "tr15582974312662",
       "title": "ZAGGER 38F1 Rattlin’ BONE（ザッガー38F1ラトリンボーン）",
@@ -18769,5 +18777,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-18T11:05:40.785000+03:00"
+  "last_check": "2026-12-18T11:10:59.206892+03:00"
 }
