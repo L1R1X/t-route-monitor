@@ -1,5 +1,21 @@
 {
   "items": {
+    "tr15582863622358": {
+      "uid": "tr15582863622358",
+      "title": "Mink 50S（ミンク50S）",
+      "price": "1 500 ¥",
+      "link": "https://t-route.net/products/mink-50s-ミンク50s",
+      "shop": "t-Route",
+      "extra": ""
+    },
+    "tr15582705647830": {
+      "uid": "tr15582705647830",
+      "title": "Rodio Craft Spoon 1091 2026 Winter（ロデオクラフトスプーン1091カラー2026冬）",
+      "price": "559 ¥",
+      "link": "https://t-route.net/products/rodio-craft-spoon-1091-2026-winter-ロデオクラフトスプーン1091カラー2026冬",
+      "shop": "t-Route",
+      "extra": ""
+    },
     "tr15583048630486": {
       "uid": "tr15583048630486",
       "title": "CRANK 33 TR Light（クランク33TRライト）",
@@ -18769,5 +18785,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-18T13:25:37.546292+03:00"
+  "last_check": "2026-12-18T13:31:21.359944+03:00"
 }
