@@ -6,7 +6,7 @@
       "price": "1 495 ¥",
       "link": "https://t-route.net/products/crank-33-tr-light-クランク33trライト",
       "shop": "t-Route",
-      "extra": "нет в наличии"
+      "extra": ""
     },
     "tr15582974312662": {
       "uid": "tr15582974312662",
@@ -14,7 +14,7 @@
       "price": "1 477 ¥",
       "link": "https://t-route.net/products/zagger-38f1-rattlin-bone-ザッガー38f1ラトリンボーン",
       "shop": "t-Route",
-      "extra": "нет в наличии"
+      "extra": ""
     },
     "tr15582649647318": {
       "uid": "tr15582649647318",
@@ -18777,5 +18777,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-18T11:25:43.451592+03:00"
+  "last_check": "2026-12-18T11:31:08.259502+03:00"
 }
