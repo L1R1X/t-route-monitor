@@ -1408,14 +1408,6 @@
       "shop": "t-Route",
       "extra": ""
     },
-    "tr7956166836438": {
-      "uid": "tr7956166836438",
-      "title": "RC Drift Spin 27 & 37（RCドリフトスピン27 & 37）",
-      "price": "600 ¥",
-      "link": "https://t-route.net/products/drift-spin",
-      "shop": "t-Route",
-      "extra": ""
-    },
     "tr9492697186518": {
       "uid": "tr9492697186518",
       "title": "Rodio Craft Plug Signature Color 2026（ロデオクラフトプラグ2026シグネイチャーカラー）",
@@ -18777,5 +18769,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-18T12:10:49.356905+03:00"
+  "last_check": "2026-12-18T12:15:52.334572+03:00"
 }
