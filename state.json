@@ -1968,14 +1968,6 @@
       "shop": "t-Route",
       "extra": "нет в наличии"
     },
-    "tr9431590043862": {
-      "uid": "tr9431590043862",
-      "title": "Deep Paradox　TYSON（タイソン）",
-      "price": "9 000 ¥",
-      "link": "https://t-route.net/products/tyson-タイソン",
-      "shop": "t-Route",
-      "extra": ""
-    },
     "tr9062736855254": {
       "uid": "tr9062736855254",
       "title": "REM23 FSR/SSSR（レム23FSR/SSSR）",
@@ -18801,5 +18793,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-19T06:40:50.728126+03:00"
+  "last_check": "2026-12-19T06:45:49.052009+03:00"
 }
