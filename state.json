@@ -1,5 +1,21 @@
 {
   "items": {
+    "tr9431590043862": {
+      "uid": "tr9431590043862",
+      "title": "Deep Paradox　TYSON（タイソン）",
+      "price": "9 000 ¥",
+      "link": "https://t-route.net/products/tyson-タイソン",
+      "shop": "t-Route",
+      "extra": ""
+    },
+    "tr15588239376598": {
+      "uid": "tr15588239376598",
+      "title": "DAYSPROUT Plug Angler's System Color 2026（ディスプラウトプラグアングラーズシステムカラー）",
+      "price": "1 500 ¥",
+      "link": "https://t-route.net/products/daysprout-plug-anglers-system-color-2026-ディスプラウトプラグアングラーズシステムカラー",
+      "shop": "t-Route",
+      "extra": ""
+    },
     "tr15589871059158": {
       "uid": "tr15589871059158",
       "title": "accuracy 2026 Limited（アキュラシー2026限定カラー）",
@@ -18801,5 +18817,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-19T13:55:43.853489+03:00"
+  "last_check": "2026-12-19T14:01:15.680883+03:00"
 }
