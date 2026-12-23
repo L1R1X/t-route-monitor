@@ -1,5 +1,29 @@
 {
   "items": {
+    "tr15599358181590": {
+      "uid": "tr15599358181590",
+      "title": "Lure Wallet TACTICAL t-Route Limited \"TRSPL\"（タクティカル t-Routeオリカラ\"TRSPL\"）",
+      "price": "12 300 ¥",
+      "link": "https://t-route.net/products/lure-wallet-tactical-t-route-limited-ロッドスタンド用ルアーワレットタクティカルt-routeオリカラ",
+      "shop": "t-Route",
+      "extra": "нет в наличии"
+    },
+    "tr15480169922774": {
+      "uid": "tr15480169922774",
+      "title": "DANGOUO t-Route Limited（団子魚t-Routeオリカラ）",
+      "price": "1 427 ¥",
+      "link": "https://t-route.net/products/dangouo-t-route-limited-団子魚t-routeオリカラ",
+      "shop": "t-Route",
+      "extra": ""
+    },
+    "tr15484662153430": {
+      "uid": "tr15484662153430",
+      "title": "BeRBie girl F t-Route Limited（バービーガールF t-Routeオリカラ）",
+      "price": "1 650 ¥",
+      "link": "https://t-route.net/products/berbie-girl-f-t-route-limited-バービーガールf-t-routeオリカラ",
+      "shop": "t-Route",
+      "extra": ""
+    },
     "tr9431590043862": {
       "uid": "tr9431590043862",
       "title": "Deep Paradox　TYSON（タイソン）",
@@ -918,7 +942,7 @@
       "price": "754 ¥",
       "link": "https://t-route.net/products/area-tray-エリアトレイ",
       "shop": "t-Route",
-      "extra": ""
+      "extra": "нет в наличии"
     },
     "tr15394932392150": {
       "uid": "tr15394932392150",
@@ -18817,5 +18841,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-23T13:55:42.088403+03:00"
+  "last_check": "2026-12-23T14:01:22.750104+03:00"
 }
