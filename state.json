@@ -1,5 +1,21 @@
 {
   "items": {
+    "tr15613042491606": {
+      "uid": "tr15613042491606",
+      "title": "NYORON～ F-DR 1091 COLOR（ニョロン～F-DR 1091カラー）",
+      "price": "1 700 ¥",
+      "link": "https://t-route.net/products/nyoron-f-dr-1091-color-ニョロン-f-dr-1091カラー",
+      "shop": "t-Route",
+      "extra": ""
+    },
+    "tr15613076078806": {
+      "uid": "tr15613076078806",
+      "title": "BCR Aluminum 1091 Color（ビークラッシュアルミ1091カラー）",
+      "price": "530 ¥",
+      "link": "https://t-route.net/products/bcr-aluminum-1091-color-ビークラッシュアルミ1091カラー",
+      "shop": "t-Route",
+      "extra": ""
+    },
     "tr15612838641878": {
       "uid": "tr15612838641878",
       "title": "Tsuri Bito 2027 February（つり人2027年2月号）",
@@ -18849,5 +18865,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-25T13:50:46.987914+03:00"
+  "last_check": "2026-12-25T13:55:40.836533+03:00"
 }
