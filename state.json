@@ -1,12 +1,20 @@
 {
   "items": {
+    "tr15630446100694": {
+      "uid": "tr15630446100694",
+      "title": "LAKSHMI55 AREA F()",
+      "price": "0 ¥",
+      "link": "https://t-route.net/products/lakshmi55-area-f",
+      "shop": "t-Route",
+      "extra": "нет в наличии"
+    },
     "tr15630440136918": {
       "uid": "tr15630440136918",
       "title": "BottomNuts HS（ボトムナッツHS）",
       "price": "1 500 ¥",
       "link": "https://t-route.net/products/bottomnuts-hs-ボトムナッツhs",
       "shop": "t-Route",
-      "extra": "нет в наличии"
+      "extra": ""
     },
     "tr15630349828310": {
       "uid": "tr15630349828310",
@@ -18897,5 +18905,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-29T13:51:03.072659+03:00"
+  "last_check": "2026-12-29T13:55:57.248142+03:00"
 }
